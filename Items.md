@@ -50,6 +50,7 @@
 * Passively grants 1 broken heart per room
 ### Shattered Heart
 * Removes 1 broken heart
+* Shots have a chance to charm enemies and make the player produce black slowing creep based off how many broken hearts you have
 > * This item can only be accessed through Tainted Leah
 # Passive Items
 ### Ophiuchus
