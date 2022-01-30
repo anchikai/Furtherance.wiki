@@ -51,3 +51,58 @@
 ### Shattered Heart
 * Removes 1 broken heart
 > * This item can only be accessed through Tainted Leah
+# Passive Items
+### Ophiuchus
+* +0.4 Tears up
+* +0.3 Damage up
+* +1 Soul Heart
+* Tears move in waves
+* Spectral tears
+### Chiron
+* +0.2 Speed up
+* Entering a new floor will give a random mapping effect
+* Entering a boss room will trigger a book effect
+### Juno
+* +1 Soul Heart
+* Tears that hit an enemy have a chance to chain down the nearest enemy for 5 seconds, preventing them from acting
+### Pallas
+* Tears bounce off the floor after floating for a short time
+* Tears cause splash damage on every bounce
+* Increases tear size by 20%
+### Ceres
+* +0.5 Damage up
+* Tears that hit an enemy have a chance to cause the player to produce green creep
+* Enemies that walk over that creep will be slowed and a tentacle will attack them
+* The tentacle will also slow the enemy
+### Vesta
+* +50% Damage up
+* Tears become extremely small
+* Tears become spectral and slightly transparent
+* Tears have a chance to split into 4 tears
+### Tech IX
+* Gain the ability to shoot small laser rings
+* Unlike Tech X, your shots do not need to be charged
+* -0.85 Tears down
+### Leaking Tank
+* When at one heart, the player will leave a trail of green creep
+### Unstable Core
+* Every time you use an active item, you create an electric shock around you
+* Shock burns enemies for 3 seconds
+### ZZZZoptionsZZZZ
+* Two items now spawn in all Treasure Rooms
+* You can choose both
+* One of the items will be 'glitched' and spawn in a random location of the room
+### Brunch
+* +2 Health up
+* +0.16 Shot Speed up
+* Heals 1 Red Heart
+### Crab Legs
+* +1 Health up
+* Whenever you move left or right, you get +0.2 Speed
+* Heals 1 Red Heart
+### Owl's Eye
+* Chance to fire a piercing and homing tear
+* The tear will do 2x damage
+### Pharoh Cat
+* -1.76 Tears down
+* Isaac shoots a pyramid formation of tears
