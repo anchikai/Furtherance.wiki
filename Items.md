@@ -17,7 +17,7 @@
 ### E Key
 * Spawns a Gigabomb
 ### C Key
-* Teleports you to a large Library with 7 books
+* Teleports you to a Library with 5 books
 ### Caps Key
 * Makes Isaac large for the current room.
 * Allows Isaac to walk over obstacles to destroy them
@@ -45,13 +45,13 @@
 * Spawns a 'glitched' item
 * They have completely random effects
 ### Heart Renovator
-* Removes 1 broken heart
-* Grants either +0.25 Damage up or +0.23 Tears up for the current room
-* Passively grants 1 broken heart per room
+* While held, Heart Renovator will passively grant one broken heart when exploring a new room.
+* When used, It will remove one broken heart and give a small damage or tears up for the room.
+* - If the player reaches a tear rate of 15 or more, it will always grant a damage up instead.
 ### Shattered Heart
 * Removes 1 broken heart
 * Shots have a chance to charm enemies and make the player produce black slowing creep based off how many broken hearts you have
-> * This item can only be accessed through Tainted Leah
+* - This item can only be accessed through Tainted Leah
 # Passive Items
 ### Ophiuchus
 * +0.4 Tears up
